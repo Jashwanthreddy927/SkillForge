@@ -42,7 +42,7 @@ export class EnrollmentComponent implements OnInit {
   toastType = signal<'success' | 'error'>('success');
 
   // ── Role helpers ──────────────────────────────────────────────────────────
-  get canAssign()  { return this.auth.hasRole('Manager', 'Admin'); }
+  get canAssign()  { return this.auth.hasRole('Manager'); }
   get canMark()    { return this.auth.hasRole('Trainer'); }
   get isManager()  { return this.auth.hasRole('Manager'); }
   get isAdmin()    { return this.auth.hasRole('Admin'); }
